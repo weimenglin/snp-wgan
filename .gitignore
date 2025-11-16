@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Data files
+data/raw/*.txt
+data/processed/*.pkl
+data/processed/*.npz
+data/synthetic/*.txt
+data/synthetic/*.npz
+
+# Model files
+models/*.pt
+models/*.pkl
+
+# Evaluation results
+evaluation/results/*.txt
+evaluation/results/*.json
+evaluation/results/*.png
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
